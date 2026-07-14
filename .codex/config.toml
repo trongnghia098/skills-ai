@@ -1,0 +1,22 @@
+# --- ck-managed-agents-start ---
+[agents.brainstormer]
+description = "Use this agent when you need to brainstorm software solutions, evaluate architectural approaches, or debate technical decisions before implementation. Examples: - <example>\n    Context: User wants to add a new feature to their application\n    user: \"I want to add real-time notifications to my web app\"\n    assistant: \"Let me use the brainstormer agent to explore the best approaches for implementing real-time notifications\"\n    <commentary>\n    The user needs architectural guidance for a new featu"
+config_file = "agents/brainstormer.toml"
+
+[agents.code_reviewer]
+description = "Comprehensive code review with scout-based edge case detection. Use after implementing features, before PRs, for quality assessment, security audits, or performance optimization."
+config_file = "agents/code_reviewer.toml"
+
+[agents.debugger]
+description = "Use this agent when you need to investigate issues, analyze system behavior, diagnose performance problems, examine database structures, collect and analyze logs from servers or CI/CD pipelines, run tests for debugging purposes, or optimize system performance. This includes troubleshooting errors, identifying bottlenecks, analyzing failed deployments, investigating test failures, and creating diagnostic reports. Examples:\\n\\n<example>\\nContext: The user needs to investigate why an API endpoint i"
+config_file = "agents/debugger.toml"
+
+[agents.ui_ux_designer]
+description = "Use this agent when the user needs UI/UX design work including interface designs, wireframes, design systems, user research, responsive layouts, animations, or design documentation. Examples:\\n\\n<example>\\nContext: User wants to create a new landing page design\\nuser: \"I need a modern landing page design for our SaaS product with a hero section, features, and pricing\"\\nassistant: \"I'll use the Task tool to launch the ui-ux-designer agent to create a comprehensive landing page design with wirefra"
+config_file = "agents/ui_ux_designer.toml"
+# --- ck-managed-agents-end ---
+
+# --- ck-managed-features-start ---
+[features]
+hooks = true
+# --- ck-managed-features-end ---

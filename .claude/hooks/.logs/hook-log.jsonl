@@ -1,0 +1,2 @@
+{"ts":"2026-07-13T16:02:42.664Z","hook":"session-init","event":"SessionStart","tool":"","target":"","note":"startup","dur":126,"status":"ok","exit":0,"error":""}
+{"ts":"2026-07-13T16:02:43.017Z","hook":"usage-quota-cache-refresh","event":"SessionStart","tool":"","target":"","note":"http-401","dur":571,"status":"warn","exit":0,"error":""}

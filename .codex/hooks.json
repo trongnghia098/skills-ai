@@ -1,0 +1,29 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"D:/rd_ai/vit/.codex/hooks/ecb4cf6a-simplify-gate.cjs\""
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Glob|Grep|Read|Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"D:/rd_ai/vit/.codex/hooks/3a19647c-scout-block.cjs\""
+          },
+          {
+            "type": "command",
+            "command": "node \"D:/rd_ai/vit/.codex/hooks/940bbc84-privacy-block.cjs\""
+          }
+        ]
+      }
+    ]
+  }
+}
